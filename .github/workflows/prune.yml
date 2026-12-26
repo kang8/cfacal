@@ -2,8 +2,7 @@ name: Monthly Prune
 
 on:
   workflow_dispatch: # allow manual triggering
-  schedule:
-    - cron: '0 7 1 * *'  # At 07:00 UTC (15:00 Beijing) on the 1st of every month
+  # event-weaver dispatches this workflow on the first of each month at 15:30 Beijing time.
 
 jobs:
   prune:
